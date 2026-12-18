@@ -1,6 +1,6 @@
 <!--
   Before you commit, replace these placeholders:
-    USERNAME                 your GitHub username (appears in the stats links)
+    sanketladdha69                 your GitHub sanketladdha69 (appears in the stats links)
     YOUR_LINKEDIN_ID         the end of your LinkedIn profile URL
     YOUR_EMAIL@example.com   your public email
     YOUR_RESUME_LINK         link to your resume (Google Drive / GitHub release / portfolio)
@@ -71,10 +71,10 @@ I hold a B.E. in Information Technology (2024) and completed CDAC's PG Certifica
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=USERNAME&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=false&amp;icon_color=7aa2f7&amp;border_color=243049&amp;bg_color=0d1321&amp;title_color=ffb547&amp;text_color=c5cee0" alt="GitHub stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&amp;layout=compact&amp;langs_count=6&amp;hide_border=false&amp;border_color=243049&amp;bg_color=0d1321&amp;title_color=ffb547&amp;text_color=c5cee0" alt="Most used languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?sanketladdha69=sanketladdha69&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=false&amp;icon_color=7aa2f7&amp;border_color=243049&amp;bg_color=0d1321&amp;title_color=ffb547&amp;text_color=c5cee0" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?sanketladdha69=sanketladdha69&amp;layout=compact&amp;langs_count=6&amp;hide_border=false&amp;border_color=243049&amp;bg_color=0d1321&amp;title_color=ffb547&amp;text_color=c5cee0" alt="Most used languages" />
 
-<img src="https://streak-stats.demolab.com?user=USERNAME&amp;hide_border=false&amp;border=243049&amp;background=0D1321&amp;ring=FFB547&amp;fire=FFB547&amp;currStreakLabel=FFB547&amp;currStreakNum=E8ECF4&amp;sideNums=E8ECF4&amp;sideLabels=93A0B8&amp;dates=93A0B8" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=sanketladdha69&amp;hide_border=false&amp;border=243049&amp;background=0D1321&amp;ring=FFB547&amp;fire=FFB547&amp;currStreakLabel=FFB547&amp;currStreakNum=E8ECF4&amp;sideNums=E8ECF4&amp;sideLabels=93A0B8&amp;dates=93A0B8" alt="Contribution streak" />
 
 </div>
 
@@ -83,7 +83,7 @@ I hold a B.E. in Information Technology (2024) and completed CDAC's PG Certifica
   workflow has run once (Actions tab), then remove the comment markers around the image.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake-dark.svg" width="100%" alt="Contribution graph animation" />
+  <img src="https://raw.githubusercontent.com/sanketladdha69/sanketladdha69/output/github-snake-dark.svg" width="100%" alt="Contribution graph animation" />
 </div>
 -->
 
