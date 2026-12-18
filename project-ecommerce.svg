@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 178" width="720" height="178" role="img" aria-labelledby="t">
+<title id="t">E-Commerce Platform, microservices-based e-commerce backend</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#131b2e"/><stop offset="1" stop-color="#0d1321"/></linearGradient></defs>
+<rect width="720" height="178" rx="18" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="719" height="177" rx="17.5" fill="none" stroke="#243049"/>
+<rect x="36" y="26" width="28" height="3" rx="1.5" fill="#ffb547"/>
+<text x="36" y="66" font-family="Iowan Old Style, Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#e8ecf4">E-Commerce Platform</text>
+<g font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#c5cee0">
+<text x="36" y="94">Microservices-based e-commerce backend built</text>
+<text x="36" y="115">from independently deployable Spring Boot services.</text>
+</g>
+<rect x="36" y="136" width="99" height="26" rx="13" fill="none" stroke="#243049"/><text x="85.5" y="153.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c5cee0">Spring Boot</text><rect x="141" y="136" width="114" height="26" rx="13" fill="none" stroke="#243049"/><text x="198.0" y="153.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c5cee0">Microservices</text><rect x="261" y="136" width="85" height="26" rx="13" fill="none" stroke="#243049"/><text x="303.5" y="153.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c5cee0">REST APIs</text>
+<g>
+<g stroke="#243049" stroke-width="1.5"><path d="M624 84L570 44M624 84L678 44M624 84L570 124M624 84L678 124"/></g>
+<circle cx="624" cy="84" r="11" fill="#0f1729"/><circle cx="624" cy="84" r="11" fill="#ffb547" fill-opacity=".16" stroke="#ffb547"/>
+<circle cx="624" cy="84" r="11" fill="none" stroke="#ffb547"><animate attributeName="r" values="11;24" dur="3s" repeatCount="indefinite"/><animate attributeName="stroke-opacity" values=".6;0" dur="3s" repeatCount="indefinite"/></circle>
+<g fill="#0f1729"><circle cx="570" cy="44" r="7"/><circle cx="678" cy="44" r="7"/><circle cx="570" cy="124" r="7"/><circle cx="678" cy="124" r="7"/></g>
+<g fill="#7aa2f7" fill-opacity=".16" stroke="#7aa2f7"><circle cx="570" cy="44" r="7"/><circle cx="678" cy="44" r="7"/><circle cx="570" cy="124" r="7"/><circle cx="678" cy="124" r="7"/></g>
+</g>
+</svg>

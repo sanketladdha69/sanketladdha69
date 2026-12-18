@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img" aria-labelledby="t d">
+<title id="t">SubScriptor, subscription and billing platform</title>
+<desc id="d">Featured project card. Built with Spring Boot, Spring Security, JWT, PostgreSQL, Razorpay and a Google Gemini AI integration.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#131b2e"/><stop offset="1" stop-color="#0d1321"/></linearGradient>
+<linearGradient id="fill" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffb547"/><stop offset="1" stop-color="#7aa2f7"/></linearGradient>
+</defs>
+<rect width="720" height="320" rx="18" fill="url(#bg)"/>
+<rect x=".5" y=".5" width="719" height="319" rx="17.5" fill="none" stroke="#243049"/>
+<rect x="36" y="32" width="36" height="3" rx="1.5" fill="#ffb547"/>
+<text x="36" y="62" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#ffb547">Featured project</text>
+<text x="36" y="112" font-family="Iowan Old Style, Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" fill="#e8ecf4">SubScriptor</text>
+<text x="36" y="142" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" fill="#93a0b8">Subscription and billing platform</text>
+<g font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#c5cee0">
+<text x="36" y="182">Plans, billing cycles and recurring payments</text>
+<text x="36" y="204">through Razorpay, secured with Spring Security</text>
+<text x="36" y="226">and JWT, plus a Google Gemini AI integration.</text>
+</g>
+<rect x="36" y="256" width="99" height="26" rx="13" fill="none" stroke="#243049"/><text x="85.5" y="273.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c5cee0">Spring Boot</text><rect x="141" y="256" width="92" height="26" rx="13" fill="none" stroke="#243049"/><text x="187.0" y="273.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c5cee0">PostgreSQL</text><rect x="239" y="256" width="78" height="26" rx="13" fill="none" stroke="#243049"/><text x="278.0" y="273.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c5cee0">Razorpay</text><rect x="323" y="256" width="85" height="26" rx="13" fill="none" stroke="#243049"/><text x="365.5" y="273.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" fill="#c5cee0">Gemini AI</text>
+
+<g>
+<rect x="452" y="34" width="232" height="252" rx="16" fill="#0f1729" stroke="#243049"/>
+<text x="472" y="70" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e8ecf4">Pro plan</text>
+<text x="472" y="88" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#93a0b8">Billed monthly</text>
+<text x="472" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" fill="#93a0b8">INR</text>
+<text x="472" y="156" font-family="Iowan Old Style, Georgia, 'Times New Roman', serif" font-size="40" font-weight="700" fill="#e8ecf4">499</text>
+<rect x="472" y="176" width="132" height="6" rx="3" fill="#1c2740"/>
+<rect x="472" y="192" width="92" height="6" rx="3" fill="#1c2740"/>
+<text x="472" y="224" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#93a0b8">Billing cycle</text>
+<rect x="472" y="232" width="192" height="7" rx="3.5" fill="#1c2740"/>
+<rect x="472" y="232" width="0" height="7" rx="3.5" fill="url(#fill)">
+<animate attributeName="width" values="0;192;192" keyTimes="0;.7;1" calcMode="spline" keySplines=".4 0 .2 1;0 0 1 1" dur="6s" repeatCount="indefinite"/>
+</rect>
+<rect x="472" y="252" width="66" height="24" rx="12" fill="#6ee7a8" fill-opacity=".12" stroke="#6ee7a8" stroke-opacity=".5"/>
+<circle cx="487" cy="264" r="3.5" fill="#6ee7a8"><animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></circle>
+<text x="497" y="268.5" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#6ee7a8">Paid</text>
+<text x="664" y="268.5" text-anchor="end" font-family="-apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" fill="#93a0b8">via Razorpay</text>
+</g>
+</svg>
