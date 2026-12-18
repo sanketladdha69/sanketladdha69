@@ -9,9 +9,9 @@
 
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Sanket Laddha, Java Backend and Full Stack Developer" width="100%" />
+<img src="./banner.svg" alt="Sanket Laddha, Java Backend and Full Stack Developer" width="100%" />
 
-<img src="./assets/typing.svg" alt="Designing secure REST APIs with Spring Boot. Modelling data with Hibernate and PostgreSQL. Building interfaces with React. Learning cloud delivery on AWS." width="640" />
+<img src="./typing.svg" alt="Designing secure REST APIs with Spring Boot. Modelling data with Hibernate and PostgreSQL. Building interfaces with React. Learning cloud delivery on AWS." width="640" />
 
 <br />
 
@@ -25,7 +25,7 @@
 
 <br />
 
-<img src="./assets/divider.svg" width="100%" height="10" alt="" />
+<img src="./divider.svg" width="100%" height="10" alt="" />
 
 ## About
 
@@ -33,39 +33,39 @@ I'm a Java backend developer from Pune who cares about the parts of software tha
 
 I hold a B.E. in Information Technology (2024) and completed CDAC's PG Certification Program in Advanced Computing at ACTS Pune in 2026. I'm looking for an entry-level backend or full-stack role where I can keep building production-grade services.
 
-<img src="./assets/divider.svg" width="100%" height="10" alt="" />
+<img src="./divider.svg" width="100%" height="10" alt="" />
 
 ## Tech stack
 
 <div align="center">
-<img src="./assets/stack.svg" width="100%" alt="Tech stack: Java, JavaScript, SQL, React.js, Spring Boot, Spring Security, Hibernate, REST APIs, PostgreSQL, MySQL, AWS, Docker, Git, GitHub, Maven." />
+<img src="./stack.svg" width="100%" alt="Tech stack: Java, JavaScript, SQL, React.js, Spring Boot, Spring Security, Hibernate, REST APIs, PostgreSQL, MySQL, AWS, Docker, Git, GitHub, Maven." />
 </div>
 
-<img src="./assets/divider.svg" width="100%" height="10" alt="" />
+<img src="./divider.svg" width="100%" height="10" alt="" />
 
 ## Projects
 
 <div align="center">
 
 <a href="https://github.com/sanketladdha69/SubScriptor">
-  <img src="./assets/project-subscriptor.svg" width="100%" alt="SubScriptor, a subscription and billing platform built with Spring Boot, PostgreSQL, Razorpay and Google Gemini AI" />
+  <img src="./project-subscriptor.svg" width="100%" alt="SubScriptor, a subscription and billing platform built with Spring Boot, PostgreSQL, Razorpay and Google Gemini AI" />
 </a>
 
 <br />
 
 <a href="https://github.com/sanketladdha69/ecommerce-microservices">
-  <img src="./assets/project-ecommerce.svg" width="100%" alt="E-Commerce Platform, a microservices-based backend built with Spring Boot" />
+  <img src="./project-ecommerce.svg" width="100%" alt="E-Commerce Platform, a microservices-based backend built with Spring Boot" />
 </a>
 
 <br />
 
 <a href="https://github.com/sanketladdha69/student-management-system">
-  <img src="./assets/project-sms.svg" width="100%" alt="Student Management System, a student records application" />
+  <img src="./project-sms.svg" width="100%" alt="Student Management System, a student records application" />
 </a>
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" height="10" alt="" />
+<img src="./divider.svg" width="100%" height="10" alt="" />
 
 ## GitHub activity
 
@@ -87,7 +87,7 @@ I hold a B.E. in Information Technology (2024) and completed CDAC's PG Certifica
 </div>
 -->
 
-<img src="./assets/divider.svg" width="100%" height="10" alt="" />
+<img src="./divider.svg" width="100%" height="10" alt="" />
 
 ## Currently
 
